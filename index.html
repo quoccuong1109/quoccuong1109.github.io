@@ -10,6 +10,9 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
   .wrap{max-width:1000px;margin:0 auto;padding:32px 20px 48px}
+  .head{display:flex;align-items:center;gap:24px}
+  .avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 12px rgba(15,23,42,.18);flex:none}
+  @media(max-width:560px){.head{flex-direction:column;align-items:flex-start;gap:14px}.avatar{width:104px;height:104px}}
   header h1{margin:0 0 4px;font-size:1.9rem}
   .sub{color:var(--muted);margin:0 0 16px}
   .student{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:12px 0 0;font-size:.95rem}
@@ -48,7 +51,9 @@
 <body>
 <div class="wrap">
 
-<header>
+<header class="head">
+  <img class="avatar" src="assets/avatar.jpg" alt="Portrait of Trần Quốc Cường" width="132" height="132">
+  <div>
   <h1>Computer Vision &amp; Perceptive AI — Coursework</h1>
   <p class="sub">Coursework • MCS 2026 • Vietnamese-German University</p>
   <p class="sub">A directory of my coursework and our team project.</p>
@@ -56,6 +61,7 @@
     <strong>Trần Quốc Cường</strong>
     <span>ID 21026027</span>
     <a href="https://github.com/quoccuong1109" target="_blank" rel="noopener">GitHub Profile</a>
+  </div>
   </div>
 </header>
 
